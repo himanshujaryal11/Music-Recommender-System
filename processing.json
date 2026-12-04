@@ -1,0 +1,19 @@
+{
+  "songs": 50683,
+  "raw_interactions": 9711301,
+  "valid_interactions_before_deduplication": 9711301,
+  "unmatched_pairs": 0,
+  "matched_pairs": 9711301,
+  "users": 962037,
+  "training_pairs": 8641219,
+  "validation_pairs": 535041,
+  "test_pairs": 535041,
+  "seconds": 950.4914048999999,
+  "fraction": 1,
+  "partitions": 8,
+  "history_cap": 50,
+  "neighbors_per_song": 200,
+  "spark_version": "3.5.4",
+  "master": "local[2]",
+  "portable_parquet": true
+}

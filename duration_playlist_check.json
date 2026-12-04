@@ -1,0 +1,13 @@
+{
+  "duration_field": "duration_ms from prepared source metadata",
+  "songs_with_valid_durations": 50683,
+  "catalog_songs": 50683,
+  "example_seed": "Love Story",
+  "example_artist": "Taylor Swift",
+  "target_minutes": 30,
+  "returned_songs": 8,
+  "actual_seconds": 1798.406,
+  "remaining_seconds": 1.594,
+  "request_seconds": 0.22371299999940675,
+  "scope": "Greedy relevance/variety selection within limit; exact fill not guaranteed. Separate from the fixed-count 500-user experiment."
+}

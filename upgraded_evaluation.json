@@ -1,0 +1,111 @@
+{
+  "test_users": 500,
+  "validation_users": 100,
+  "seed": 42,
+  "protocol": "Uniform hash sample of eligible users; at most five deterministic training seeds per user; one hidden song per split. Validation chooses balance, then untouched test compares all methods. Test uses sampling seed+1.",
+  "training_fingerprint": "ffab77c38d9f9fd6dc41397b2f672e35117e5b1cd6c4e10c8c167ffd71ffbba0",
+  "validation_user_digest": "494e9d54ecc7c8a95e0ebf390b4153885c465aace8d25875ee60bd9a1506bbc7",
+  "test_user_digest": "ad07963639af615e8fcd2e430c48830c04e882b3175c0b8151766c5fa6370e57",
+  "validation_trials": [
+    {
+      "balance": 0.15,
+      "variety": 0.3,
+      "ndcg_at_10": 0.0860978821517832
+    },
+    {
+      "balance": 0.35,
+      "variety": 0.3,
+      "ndcg_at_10": 0.08805333512288525
+    },
+    {
+      "balance": 0.6,
+      "variety": 0.3,
+      "ndcg_at_10": 0.07622312263909616
+    }
+  ],
+  "selected_settings": {
+    "balance": 0.35,
+    "variety": 0.3
+  },
+  "methods": {
+    "Original two-signal": {
+      "recall_at_10": 0.082,
+      "ndcg_at_10": 0.05337368179606379,
+      "returned": 10.0,
+      "artist_variety": 0.8530000000000001,
+      "duplicate_rate": 0.0,
+      "novelty_proxy": 0.7395814242920657,
+      "intra_list_similarity": 0.8989159854613775,
+      "similarity_users": 500,
+      "catalog_coverage": 0.02298601108853067,
+      "median_seconds": 0.17131884999980684,
+      "p95_seconds": 0.2016275949998544,
+      "mixed_shared_cache_median_seconds": 0.17097145000025193,
+      "mixed_shared_cache_p95_seconds": 0.19439927500065995
+    },
+    "Listening only": {
+      "recall_at_10": 0.24,
+      "ndcg_at_10": 0.1340326298839772,
+      "returned": 10.0,
+      "artist_variety": 0.40479999999999994,
+      "duplicate_rate": 0.0,
+      "novelty_proxy": 0.3773300528253246,
+      "intra_list_similarity": 0.6761128347872609,
+      "similarity_users": 500,
+      "catalog_coverage": 0.05854033896967425,
+      "median_seconds": 0.00345564999997805,
+      "p95_seconds": 0.004254294999918784,
+      "mixed_shared_cache_median_seconds": 0.0037407499999062566,
+      "mixed_shared_cache_p95_seconds": 0.0050234749994160655
+    },
+    "PageRank without variety": {
+      "recall_at_10": 0.186,
+      "ndcg_at_10": 0.09643371685638186,
+      "returned": 10.0,
+      "artist_variety": 0.43139999999999995,
+      "duplicate_rate": 0.0,
+      "novelty_proxy": 0.37140106160424735,
+      "intra_list_similarity": 0.7501597932993694,
+      "similarity_users": 500,
+      "catalog_coverage": 0.05366691000927332,
+      "median_seconds": 0.35302620000038587,
+      "p95_seconds": 0.3804167750000488,
+      "mixed_shared_cache_median_seconds": 0.3628632500003732,
+      "mixed_shared_cache_p95_seconds": 0.43235629499986294
+    },
+    "Upgraded with variety": {
+      "recall_at_10": 0.188,
+      "ndcg_at_10": 0.09289768616359552,
+      "returned": 10.0,
+      "artist_variety": 0.5352,
+      "duplicate_rate": 0.0,
+      "novelty_proxy": 0.3671184777338267,
+      "intra_list_similarity": 0.6866022512098313,
+      "similarity_users": 500,
+      "catalog_coverage": 0.05554130576327368,
+      "median_seconds": 0.35490240000035556,
+      "p95_seconds": 0.36961666000006516,
+      "mixed_shared_cache_median_seconds": 0.015819299999748182,
+      "mixed_shared_cache_p95_seconds": 0.3958702850000008
+    }
+  },
+  "paired_recall_difference_95pct_bootstrap": [
+    0.076,
+    0.136
+  ],
+  "latency": {
+    "index_load_seconds": 1.4081716000000597,
+    "cold_engine_and_request_seconds": 0.9593783000000258,
+    "warm_repeated_request_median_seconds": 0.014667049999843584,
+    "warm_repeated_request_p95_seconds": 0.015894730000172785,
+    "warm_repeats": 30
+  },
+  "limitations": [
+    "Local timings exclude browser rendering and optional audio preview network checks.",
+    "Novelty proxy is one minus log(1+listener count) divided by log(1+maximum listener count); it is not observed user satisfaction.",
+    "Original two-signal is the old content/listening ranker. Historical Neo4j hybrid results use a different 100-user protocol and are not a direct before/after comparison.",
+    "Local PageRank runs on a bounded candidate graph, not the complete Neo4j graph.",
+    "Candidate pool and five-seed limit can miss relevant songs. Accuracy estimates are sample results."
+  ],
+  "comparison_timing_scope": "First 30 test users, preloaded metadata indexes, separate engine per method, distinct request combinations; browser and previews excluded. Mixed shared-cache evaluation timings are retained separately and are not fair method speed comparisons."
+}

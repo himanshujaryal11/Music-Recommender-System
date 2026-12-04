@@ -1,0 +1,13 @@
+{
+  "stats_view_no_exception": true,
+  "catalog": "Full prepared catalog",
+  "selected_match": "Love Story \u2014 Taylor Swift (CA6BB1)",
+  "initial_results": 10,
+  "app_test_request_seconds": 1.595934699999816,
+  "ranking_seconds": 0.15761969999948633,
+  "fuzzy_search": true,
+  "like_feedback": true,
+  "artist_cap": true,
+  "connections_view_no_exception": true,
+  "audio_checks": "Off by default; audible playback not tested"
+}

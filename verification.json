@@ -1,0 +1,11 @@
+{
+  "date_local": "2026-10-04",
+  "timezone": "Asia/Calcutta",
+  "tests": {"passed": 16, "skipped": 0, "seconds": 43.31, "exit_code": 0, "spark_enabled": true, "neo4j_enabled": true},
+  "test_note": "Windows printed Access denied during Spark teardown after the passing summary; the process exited with code 0.",
+  "dependency_check": "No broken requirements found",
+  "compose_configuration": "Validated; Docker configuration-file access warnings were emitted",
+  "docker_build_and_startup": "Not verified: Docker engine unavailable",
+  "full_data_interface": "Ten results with graph evidence; connections view and benchmark charts rendered without an application exception",
+  "audio": "Header availability checked separately; audible playback not verified"
+}

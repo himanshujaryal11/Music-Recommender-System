@@ -1,0 +1,62 @@
+{
+  "date": "2026-10-07",
+  "automated_suite": {
+    "passed": 27,
+    "seconds": 24.8,
+    "exit_code": 0,
+    "spark_integration": true,
+    "neo4j_integration": true,
+    "note": "Windows printed Access denied during Spark teardown after all tests passed; pytest exit code was zero."
+  },
+  "final_ui_followup": {
+    "passed": 2,
+    "seconds": 2.44,
+    "scope": "Preview-message checks; final 27-test suite additionally covers duration controls"
+  },
+  "dependency_check": "pip check: no broken requirements",
+  "full_catalog_ui": "results/upgraded_ui_smoke.json",
+  "duration_playlist": "results/duration_playlist_check.json",
+  "evaluation": {
+    "validation_users": 100,
+    "test_users": 500,
+    "source": "results/upgraded_evaluation.json",
+    "separate_cache_timing_users": 30
+  },
+  "artifacts": {
+    "pptx": {
+      "slides": 17,
+      "planned_seconds": 900,
+      "editable_charts": 2,
+      "editable_tables": 5,
+      "architecture_slide": 5,
+      "upgrade_slide": 16,
+      "package_and_layout_checks": "passed",
+      "rendered_slides_reviewed": 17,
+      "native_powerpoint_opened": false
+    },
+    "docx": {
+      "package_and_required_content_checks": "passed",
+      "visual_layout_verified": false,
+      "reason": "Packaged renderer cannot find LibreOffice soffice.exe."
+    },
+    "tableau": {
+      "dashboards": 4,
+      "worksheets": 16,
+      "embedded_csv_tables": 3,
+      "package_references_and_source_values": "passed",
+      "native_application_opened": false,
+      "reason": "Native Tableau access was not approved in this conversation."
+    }
+  },
+  "artifact_sha256": {
+    "Music_Recommendation_Upgraded_Report.docx": "92ffe41c7258a2403fe466018a54d9375028ac924de2c194f4c5cd830726ed25",
+    "Music_Recommendation_Upgraded_Presentation_Complete.pptx": "1bc151874ec305bf845747abfe4cd94397276972ad06f93087f72bc96150a29a",
+    "Music_Recommendation_Upgraded_Dashboard.twbx": "dd8ba31a1acc384fe9478d4ec1174a0e1d8ea7adad9e10a1670e97bcef5177a5"
+  },
+  "limits": [
+    "No audible playback verification",
+    "No completed Docker build/startup verification",
+    "No user enjoyment study",
+    "Timed selection stays within its limit but does not guarantee an exact duration fit"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "mode": "content_only",
+  "source": "Actual specified Kaggle Music Info.csv",
+  "songs_in_serving_catalog": 50683,
+  "trials": [
+    {
+      "seed_name": "Love Story",
+      "artist": "Taylor Swift",
+      "seconds": 0.786417999999685,
+      "result_count": 10,
+      "preview_header_accessible": true
+    },
+    {
+      "seed_name": "Mr. Brightside",
+      "artist": "The Killers",
+      "seconds": 2.1446254000002227,
+      "result_count": 10,
+      "preview_header_accessible": true
+    },
+    {
+      "seed_name": "Big Yellow Taxi",
+      "artist": "Counting Crows",
+      "seconds": 1.766235899998719,
+      "result_count": 10,
+      "preview_header_accessible": true
+    }
+  ],
+  "playback": "Not audibly verified; HEAD requests only, no audio saved",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.14",
+  "logical_cpus": 12,
+  "ram_bytes": 16890519552,
+  "python_rss_after_trials": 38682624
+}

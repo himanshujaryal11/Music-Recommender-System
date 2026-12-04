@@ -1,0 +1,7 @@
+{
+  "rows": 100000,
+  "pandas_seconds": 0.15691739999965648,
+  "spark_including_startup_seconds": 34.23414849999972,
+  "outputs_equal": true,
+  "scope": "First bounded input rows; identical CSV read included in both timers; single laptop only"
+}

@@ -1,0 +1,54 @@
+{
+  "songs": {
+    "rows": 50683,
+    "columns": [
+      "track_id",
+      "name",
+      "artist",
+      "spotify_preview_url",
+      "spotify_id",
+      "tags",
+      "genre",
+      "year",
+      "duration_ms",
+      "danceability",
+      "energy",
+      "key",
+      "loudness",
+      "mode",
+      "speechiness",
+      "acousticness",
+      "instrumentalness",
+      "liveness",
+      "valence",
+      "tempo",
+      "time_signature"
+    ],
+    "missing": {
+      "tags": 1127,
+      "genre": 28335
+    },
+    "exact_duplicates": 0,
+    "unique_ids": {
+      "songs:track_id": 50683,
+      "songs:spotify_id": 50674
+    }
+  },
+  "history": {
+    "rows": 9711301,
+    "columns": [
+      "track_id",
+      "user_id",
+      "playcount"
+    ],
+    "missing": {},
+    "exact_duplicates": 0,
+    "unique_ids": {
+      "history:track_id": 30459,
+      "history:user_id": 962037
+    }
+  },
+  "history_tracks_with_metadata": 30459,
+  "inspection_seconds": 110.06949370000075,
+  "engine": "Spark 3.5.4"
+}

@@ -1,0 +1,54 @@
+{
+  "split": "test",
+  "eligible_users": 535041,
+  "evaluated_users": 100,
+  "user_selection": "First user IDs in lexical order; bounded evaluation, not a random population estimate",
+  "methods": {
+    "popularity": {
+      "recall_at_10": 0.06,
+      "ndcg_at_10": 0.02778266255519574,
+      "seconds": 0.006883202999943023,
+      "returned": 10.0,
+      "diversity": 0.381468518442364,
+      "diversity_users": 100,
+      "catalog_coverage": 0.0005129925221474657
+    },
+    "content": {
+      "recall_at_10": 0.0,
+      "ndcg_at_10": 0.0,
+      "seconds": 0.6597629359999791,
+      "returned": 10.0,
+      "diversity": 0.0851130917793902,
+      "diversity_users": 100,
+      "catalog_coverage": 0.005011542331748318
+    },
+    "listening": {
+      "recall_at_10": 0.3,
+      "ndcg_at_10": 0.19532934744071295,
+      "seconds": 0.03095743100009713,
+      "returned": 10.0,
+      "diversity": 0.3360535813406507,
+      "diversity_users": 100,
+      "catalog_coverage": 0.015448967109287138
+    },
+    "content_listening": {
+      "recall_at_10": 0.14,
+      "ndcg_at_10": 0.11248996447822396,
+      "seconds": 0.6711129470000469,
+      "returned": 10.0,
+      "diversity": 0.0970949830733401,
+      "diversity_users": 100,
+      "catalog_coverage": 0.006234832192253813
+    },
+    "hybrid": {
+      "recall_at_10": 0.15,
+      "ndcg_at_10": 0.12417813498752875,
+      "seconds": 1.1727503049999997,
+      "returned": 10.0,
+      "diversity": 0.10797587186044105,
+      "diversity_users": 100,
+      "catalog_coverage": 0.007201625791685575
+    }
+  },
+  "full_graph_hybrid_status": "measured"
+}

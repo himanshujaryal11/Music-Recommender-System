@@ -1,0 +1,6 @@
+{
+  "existing_training_edges": 4723000,
+  "safe_resume_offset": 4700000,
+  "evidence": "Previous import log after committed batches; unchanged training Parquet files",
+  "training_fingerprint": "ffab77c38d9f9fd6dc41397b2f672e35117e5b1cd6c4e10c8c167ffd71ffbba0"
+}

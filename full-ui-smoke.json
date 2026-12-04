@@ -1,0 +1,9 @@
+{
+  "song": "Love Story",
+  "artist": "Taylor Swift",
+  "results": 10,
+  "graph_used": true,
+  "graph_view_without_exception": true,
+  "recommendation_seconds": 0.957928700000025,
+  "audio": "Network preview checks disabled in UI test; separately checked headers on three real URLs"
+}

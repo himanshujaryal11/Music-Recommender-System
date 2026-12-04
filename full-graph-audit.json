@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "Song": 50683,
+    "User": 962037,
+    "Artist": 8317,
+    "Tag": 100,
+    "Genre": 15,
+    "training_edges": 8641219,
+    "saved_neighbor_pairs": 5175633
+  },
+  "held_out_edge_sample": {
+    "test": {
+      "checked_pairs": 1000,
+      "leaked_edges": 0
+    },
+    "validation": {
+      "checked_pairs": 1000,
+      "leaked_edges": 0
+    }
+  },
+  "scope": "Full node/edge counts; leakage sample plus training-only import and fingerprint checks"
+}

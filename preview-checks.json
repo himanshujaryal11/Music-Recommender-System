@@ -1,0 +1,16 @@
+{
+  "checked_at_utc": "2026-10-03T21:03:55.927231+00:00",
+  "scope": "HEAD requests only; no audio saved and audible playback not verified",
+  "checks": [
+    {
+      "song": "Love Story",
+      "artist": "Taylor Swift",
+      "header_accessible": true
+    },
+    {
+      "song": "Mr. Brightside",
+      "artist": "The Killers",
+      "header_accessible": true
+    }
+  ]
+}

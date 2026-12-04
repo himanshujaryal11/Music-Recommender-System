@@ -1,0 +1,8 @@
+{
+  "seconds": 256.77264339999965,
+  "source": "C:\\Users\\shubh\\Documents\\Codex\\2026-10-03\\complete-the-projecthuman-friendly-writing-and\\outputs\\music-recommender\\artifacts",
+  "interaction_split": "train",
+  "imported_pairs": 8641219,
+  "resumed_from_pairs": 4700000,
+  "timing_scope": "This import invocation, including repeated metadata checks; excludes earlier interrupted work"
+}
